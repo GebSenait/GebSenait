@@ -135,7 +135,7 @@ I don’t just build models:- I ensure they are **validated, explainable, and pr
 ## 📈 Professional Highlights
 ![Impact](https://img.shields.io/badge/Impact-2E8B57?style=flat-square)  
 
-- RiverAI & Digital: Improved conversational AI workflow reliability by 25% by validating enterprise AI agents
+- RiverAI & Digital: Improved conversational AI workflow reliability by **25%** by validating enterprise AI agents
 - YOONO: Reduced report errors by **35%** through automation  
 - Engage2Excel: Automated **60% of workflows**, cutting regression effort in half  
 - 15Wins Venture: Mentored founders, improving MVP validation success by **20%**  
