@@ -62,43 +62,6 @@ Building data-driven solutions grounded in reliability.
 My differentiator:  
 I don’t just build models:- I ensure they are **validated, explainable, and production-trusted**.
 
----
-
-## 🧰 Tools & Technologies
-
-### 🧪 Test Automation & Quality
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-FFD93B?style=flat-square&logo=playwright&logoColor=black)
-![Cucumber](https://img.shields.io/badge/Cucumber-5F9EA0?style=flat-square&logo=cucumber&logoColor=white)
-![RestAssured](https://img.shields.io/badge/RestAssured-1E90FF?style=flat-square)
-![TestNG](https://img.shields.io/badge/TestNG-008080?style=flat-square)
-![Pytest](https://img.shields.io/badge/Pytest-4B8BBE?style=flat-square)
-
-### 📊 Data Quality & ML Validation
-![Great Expectations](https://img.shields.io/badge/Great%20Expectations-DA70D6?style=flat-square)
-![Evidently AI](https://img.shields.io/badge/Evidently%20AI-FF69B4?style=flat-square)
-
-### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-### 🚀 CI/CD & DevOps
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-
-### 🔐 Performance & Security
-![JMeter](https://img.shields.io/badge/JMeter-FF6A00?style=flat-square&logo=apachejmeter&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-000000?style=flat-square&logo=zap&logoColor=white)
-
-### 📋 Test Management & Collaboration
-![TestRail](https://img.shields.io/badge/TestRail-1F8ACB?style=flat-square)
-![Azure Test Plans](https://img.shields.io/badge/Azure%20Test%20Plans-0078D4?style=flat-square)
-![Zephyr](https://img.shields.io/badge/Zephyr-FF4500?style=flat-square)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-
----
-
 ## 🚀 Featured Projects
 
 ### 🔹 ML Validation & Data Quality Framework
@@ -172,6 +135,7 @@ I don’t just build models:- I ensure they are **validated, explainable, and pr
 ## 📈 Professional Highlights
 ![Impact](https://img.shields.io/badge/Impact-2E8B57?style=flat-square)  
 
+- RiverAI & Digital: Improved conversational AI workflow reliability by 25% by validating enterprise AI agents
 - YOONO: Reduced report errors by **35%** through automation  
 - Engage2Excel: Automated **60% of workflows**, cutting regression effort in half  
 - 15Wins Venture: Mentored founders, improving MVP validation success by **20%**  
